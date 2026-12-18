@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.apiforge",
+  "appName": "API Forge",
+  "webDir": "www",
+  "backgroundColor": "#1fb37a",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#1fb37a",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#1fb37a",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
